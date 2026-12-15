@@ -144,22 +144,28 @@ var raid_en = [];
 var raids = {};
 
 var raidjson = [
-{"start":1794805200000,"tier4":["354M"],"tier5":[488,491,"641SH"]},
-{"start":1795582800000,"tier4":["376M"],"tier5":[386,"386A","386D","386S","641SH"]},
-{"start":1795842000000,"tier4":["36M","376M"],"tier5":[386,"386A","386D","386S","641SH"]},
-{"start":1795881600000,"tier4":["376M"],"tier5":[386,"386A","386D","386S","641SH"]},
-{"start":1796187600000,"tier4":["80M"],"tier5":[895,"483SH"]},
 {"start":1796792400000,"tier4":["94M"],"tier5":[380,381,485,638,639,640,894,895,"483SH"]},
 {"start":1797685200000,"tier4":["94M"],"tier5":["150R","483SH"]},
 {"start":1797696000000,"tier4":["94M"],"tier5":[380,381,485,638,639,640,894,895,"483SH"]},
 {"start":1797397200000,"tier4":["227M"],"tier5":[250,"483SH"]},
 {"start":1798002000000,"tier4":["362M"],"tier5":[249,"483SH"]},
-{"start":1798606800000,"tier4":["870M"],"tier5":["641T","642T","645T","483SH"]}
+{"start":1798606800000,"tier4":["870M"],"tier5":["641T","642T","645T","483SH"]},
+{"start":1799211600000,"tier4":["381M"],"tier5":["484SH"]},
+{"start":1799470800000,"tier4":["478M","381M"],"tier5":["484SH"]},
+{"start":1799510400000,"tier4":["381M"],"tier5":["484SH"]},
+{"start":1799816400000,"tier4":["380M"],"tier5":["484SH"]},
+{"start":1800421200000,"tier4":["303M"],"tier5":[243,244,245,"484SH"]},
+{"start":1801026000000,"tier4":["208M"],"tier5":[643,"484SH"]},
+{"start":1801285200000,"tier4":["780M","208M"],"tier5":[643,"484SH"]},
+{"start":1801324800000,"tier4":["208M"],"tier5":[643,"484SH"]}
 ];
 
 var changelogjson = {
     "items": [
-		{"ver":"1.13.107","date":"24.11.2026","change":["Add raid and event schedule for December 2026"]},
+		{"ver":"1.13.110","date":"15.12.2026","change":["Add raid and event schedule for January 2027"]},
+		{"ver":"1.13.109","date":"01.12.2026","change":["New Shiny: Pyukumuku"]},
+		{"ver":"1.13.108","date":"24.11.2026","change":["Add raid and event schedule for December 2026"]},
+		{"ver":"1.13.107","date":"06.11.2026","change":["New Shiny: Hisuian Sliggoo and Hisuian Goodra"]},
 		{"ver":"1.13.106","date":"01.11.2026","change":["New Shiny: Greavard"]},
 		{"ver":"1.13.105","date":"20.10.2026","change":["Add raid and event schedule for November 2026"]},
 		{"ver":"1.13.104","date":"02.10.2026","change":["New Shiny: Shroodle"]},
